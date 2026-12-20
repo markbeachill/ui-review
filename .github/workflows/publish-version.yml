@@ -1,0 +1,22 @@
+name: Publish UI gallery version
+on:
+  push:
+    branches: [main]
+    paths: [RELEASE]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python verify.py
+      - name: Release verified platform
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(cat RELEASE)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          gh release create "v$version" --target "$GITHUB_SHA" --title "UI Review $version" --notes "Writing Doctor, Draft Desk and Reflective Writer galleries. The screenshots use fictional writing. Browse https://markbeachill.github.io/ui-review/"
