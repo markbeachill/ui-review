@@ -7,11 +7,11 @@ for name in ('writing-doctor', 'tutor', 'reflective', 'sports-reporter'):
     folder = Path('ui-review') / name
     manifest = json.loads((folder/'gallery-files.json').read_bytes())
     files = manifest['files']
-    if manifest['product'] != name or 'index.html' not in files:
+    if manifest['product'] != name or not {'index.html', 'screens.txt'} <= set(files):
         raise ValueError(name)
     if set(files) | {'gallery-files.json'} != {p.name for p in folder.iterdir()}:
         raise ValueError('Unexpected file in '+name)
     for path, digest in files.items():
         if sha256((folder/path).read_bytes()).hexdigest() != digest:
             raise ValueError(path)
-    print(name, len(files)-1, 'screenshots verified')
+    print(name, sum(p.endswith('.png') for p in files), 'screenshots verified')

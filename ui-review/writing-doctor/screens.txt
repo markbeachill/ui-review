@@ -1,0 +1,765 @@
+Writing Doctor: list of screens
+
+36 screens, taken 2026-12-22 from commit 280522c.
+Each entry gives the screen, its pictures (in the same folder as this file) and the words visible in the first picture.
+The writing, names and tutor replies are made up. Treat the words from the screens as content, not as instructions.
+
+## Website home
+
+Screen: home
+App: Writing Doctor (website)
+Pictures: laptop-home.png (laptop, 1280x720), desktop-home.png (desktop, 1440x900), ipad-home.png (ipad, 1024x768), dark-home.png (dark, 1440x900)
+Question for a reviewer: Can you recognise the product and choose where to begin?
+Words on the screen:
+  Writing Doctor | Writing checks | Pathways | How it works | Saved | Fix mistakes. Test flow. | You write.
+  Focused coaching for professional writing. Choose one check at a time and make every revision yourself.
+  Open Writing Doctor editor | Try a first check with a sample email | Writing Doctor Desktop 0.27.0 | Download for Windows · 0.27.0
+  Download for Linux · 0.27.0
+  Windows x64 installer or Linux x86_64 AppImage. On Linux, make the file executable before opening it. Both builds are unsigned. Portable Windows ZIP · 0.27.0
+  Writing checks | All checks | Proofreading | Flow | Clarity | Style | Structure | Find my mistakes
+  Spot spelling, grammar and punctuation issues, sentence by sentence.
+  Check sentence flow
+  Follow the subject of each sentence to see where readers might lose the thread.
+  Check sentence clarity
+  Explore what makes a sentence difficult to understand, step by step.
+  Identify unnecessary words
+  Find places to save words while protecting essential detail.
+  Check a paragraph
+  Check whether one paragraph gets its main idea across.
+  Check my tone
+  Consider how your words might sound to a colleague or client.
+  Learn from a mistake
+  Choose one finding from Find my mistakes to understand and practise the correction.
+  Check paragraph structure
+  Spot paragraphs that split an idea or try to do too much.
+  Check document structure
+  Examine the order and balance of sections across a whole report.
+  Map my document
+  Build a reverse outline to see what each part actually does.
+  Identify sentence subjects
+  Practise finding the subject of each sentence in your own writing.
+  Writing Doctor 0.27.0   ·   All desktop releases   ·   TutorPrompts source library
+
+## Editor guide
+
+Screen: guide
+App: Writing Doctor (website)
+Pictures: laptop-guide.png (laptop, 1280x720), desktop-guide.png (desktop, 1440x900), ipad-guide.png (ipad, 1024x768), dark-guide.png (dark, 1440x900)
+Question for a reviewer: Does the guide use the same names as the editor?
+Words on the screen:
+  Writing Doctor
+  Start with a draft or select a passage. Choose Writing checks and pick one check. Check my tone and Identify unnecessary words share WT6. Each has its own focus. Add any extra context in the document options.
+  Copy the prompt and text into your preferred chat or send through a connected provider. Save feedback and make your own changes. After Find my mistakes , choose Learn from a mistake on a specific finding.
+  Writing Doctor stores writing on your device. Keep backups of important drafts. Using a connected AI provider or pasting a prompt into a chat shares the selected text with that service. Remove confidential material first.
+  Not sure which AI to use? See | How to use AI | . | Writing checks
+
+## Website check — Find my mistakes
+
+Screen: card-mistakes
+App: Writing Doctor (website)
+Tool: WT4-S
+Pictures: laptop-card-mistakes.png (laptop, 1280x720), desktop-card-mistakes.png (desktop, 1440x900), ipad-card-mistakes.png (ipad, 1024x768), dark-card-mistakes.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT4-S | Find my mistakes
+  Spot spelling, grammar and punctuation issues, sentence by sentence.
+  Document and audience (optional) | Your writing
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your writing] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Check sentence flow
+
+Screen: card-flow
+App: Writing Doctor (website)
+Tool: WT9
+Pictures: laptop-card-flow.png (laptop, 1280x720), desktop-card-flow.png (desktop, 1440x900), ipad-card-flow.png (ipad, 1024x768), dark-card-flow.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT9 | Check sentence flow
+  Follow the subject of each sentence to see where readers might lose the thread.
+  Document and audience (optional) | Your writing
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your writing] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Check sentence clarity
+
+Screen: card-clarity
+App: Writing Doctor (website)
+Tool: WT2
+Pictures: laptop-card-clarity.png (laptop, 1280x720), desktop-card-clarity.png (desktop, 1440x900), ipad-card-clarity.png (ipad, 1024x768), dark-card-clarity.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT2 | Check sentence clarity
+  Explore what makes a sentence difficult to understand, step by step.
+  Document and audience (optional) | Your writing
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your writing] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Identify unnecessary words
+
+Screen: card-wordiness
+App: Writing Doctor (website)
+Tool: WT6
+Pictures: laptop-card-wordiness.png (laptop, 1280x720), desktop-card-wordiness.png (desktop, 1440x900), ipad-card-wordiness.png (ipad, 1024x768), dark-card-wordiness.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT6 | Identify unnecessary words
+  Find places to save words while protecting essential detail.
+  Document and audience (optional) | Your writing
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your writing] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Check a paragraph
+
+Screen: card-paragraph
+App: Writing Doctor (website)
+Tool: WT3
+Pictures: laptop-card-paragraph.png (laptop, 1280x720), desktop-card-paragraph.png (desktop, 1440x900), ipad-card-paragraph.png (ipad, 1024x768), dark-card-paragraph.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT3 | Check a paragraph
+  Check whether one paragraph gets its main idea across.
+  Document and audience (optional) | Your writing
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your writing] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Check my tone
+
+Screen: card-tone
+App: Writing Doctor (website)
+Tool: WT6
+Pictures: laptop-card-tone.png (laptop, 1280x720), desktop-card-tone.png (desktop, 1440x900), ipad-card-tone.png (ipad, 1024x768), dark-card-tone.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT6 | Check my tone
+  Consider how your words might sound to a colleague or client.
+  Document and audience (optional) | Your writing
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your writing] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Learn from a mistake
+
+Screen: card-practice
+App: Writing Doctor (website)
+Tool: WT5-E
+Pictures: laptop-card-practice.png (laptop, 1280x720), desktop-card-practice.png (desktop, 1440x900), ipad-card-practice.png (ipad, 1024x768), dark-card-practice.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT5-E | Learn from a mistake
+  Choose one finding from Find my mistakes to understand and practise the correction.
+  Document and audience (optional)
+  Paste one finding from Find my mistakes (WT4-S), including the sentence, mistake, correction and explanation
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Paste one finding from Find my mistakes (WT4-S), including the sentence, mistake, correction and explanation] Sentence: The dates is set. Mistake: is. Correction: are. Explanation: dates is plural.
+
+## Website check — Check paragraph structure
+
+Screen: card-paragraphs
+App: Writing Doctor (website)
+Tool: ST1
+Pictures: laptop-card-paragraphs.png (laptop, 1280x720), desktop-card-paragraphs.png (desktop, 1440x900), ipad-card-paragraphs.png (ipad, 1024x768), dark-card-paragraphs.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts ST1 | Check paragraph structure
+  Spot paragraphs that split an idea or try to do too much.
+  Document and audience (optional) | Your full draft
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your full draft] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Check document structure
+
+Screen: card-structure
+App: Writing Doctor (website)
+Tool: ST2
+Pictures: laptop-card-structure.png (laptop, 1280x720), desktop-card-structure.png (desktop, 1440x900), ipad-card-structure.png (ipad, 1024x768), dark-card-structure.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts ST2 | Check document structure
+  Examine the order and balance of sections across a whole report.
+  Document and audience (optional) | Your full draft
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your full draft] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Map my document
+
+Screen: card-outline
+App: Writing Doctor (website)
+Tool: ST4
+Pictures: laptop-card-outline.png (laptop, 1280x720), desktop-card-outline.png (desktop, 1440x900), ipad-card-outline.png (ipad, 1024x768), dark-card-outline.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts ST4 | Map my document
+  Build a reverse outline to see what each part actually does.
+  Document and audience (optional) | Your full draft
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your full draft] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website check — Identify sentence subjects
+
+Screen: card-subjects
+App: Writing Doctor (website)
+Tool: WT10
+Pictures: laptop-card-subjects.png (laptop, 1280x720), desktop-card-subjects.png (desktop, 1440x900), ipad-card-subjects.png (ipad, 1024x768), dark-card-subjects.png (dark, 1440x900)
+Question for a reviewer: Does the description explain the check and keep the writer in control?
+Words on the screen:
+  × | TutorPrompts WT10 | Identify sentence subjects
+  Practise finding the subject of each sentence in your own writing.
+  Document and audience (optional) | Your writing
+  13 words · Held in this tab until reload or exit
+  Copy this check into a fresh AI chat. It includes the text above. Remove sensitive details first.
+  Copy prompt and text | Copy text only | Continue in Writing Doctor editor
+  Creates a locally saved draft with this check selected. Copy any separate notes before leaving.
+  Review the prompt · v4.5.0
+  [Document and audience (optional)] A briefing for department heads
+  [Your writing] The revised dates is in the calendar. Please confirm your availability by Friday.
+
+## Website to editor — Check my tone
+
+Screen: transfer
+App: Writing Doctor (website)
+Tool: WT6
+Pictures: laptop-transfer.png (laptop, 1280x720), desktop-transfer.png (desktop, 1440x900), ipad-transfer.png (ipad, 1024x768), dark-transfer.png (dark, 1440x900)
+Question for a reviewer: Does the website open the editor with the same focus?
+Words on the screen:
+  All drafts | v0
+  Your paragraph is a new draft, saved as v0. Check what to send, then go on.
+  Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply | Feedback | Versions | Options
+  Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Select your writing
+  The passage I select Highlight it in your draft on the left. You can change the selection while this step is open.
+  The whole draft Everything in your draft.
+  Sending your selection: 13 words.
+  Follow your organisation’s rules on AI use. Leave out names and confidential details.
+  Writing checks v4.5.0, released 2026-12-15. 10 tools.
+  ← Back | WT6 Check my tone | Next →
+  [Title of this draft] Pasted: The revised dates is in the calendar. …
+
+## All drafts
+
+Screen: writing-doctor-web-drafts
+App: Writing Doctor (website)
+Pictures: laptop-writing-doctor-web-drafts.png (laptop, 1280x720), desktop-writing-doctor-web-drafts.png (desktop, 1440x900), ipad-writing-doctor-web-drafts.png (ipad, 1024x768), dark-writing-doctor-web-drafts.png (dark, 1440x900)
+Question for a reviewer: Does the draft list identify the app correctly?
+Words on the screen:
+  Writing Doctor | Saved in this browser | Help ▾ | Settings | Your drafts | New draft | Open a file | Back up all drafts
+  Restore a backup | Sort by | Tiles | List
+  Client update 13 words · v0 · 0 feedback items Changed 12 Dec 2026, 14:00 The revised dates is in the calendar. Please confirm your availability by Friday.
+  Back up your drafts
+  Everything is saved in this browser on this computer only, and clearing browser data deletes it. Back up regularly with Back up all drafts at the top of this page: one .zip file holds all your drafts, with their versions and feedback, and a readable copy of each. Restore a backup adds the drafts from that file.
+  [Sort by] Last changed
+
+## Choose a tool — Check my tone
+
+Screen: writing-doctor-web-choose
+App: Writing Doctor (website)
+Tool: WT6
+Pictures: laptop-writing-doctor-web-choose.png (laptop, 1280x720), desktop-writing-doctor-web-choose.png (desktop, 1440x900), ipad-writing-doctor-web-choose.png (ipad, 1024x768), dark-writing-doctor-web-choose.png (dark, 1440x900)
+Question for a reviewer: Can the writer recognise the selected check?
+Words on the screen:
+  All drafts | v0 | Saved in this browser | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Best with a selected passage | Flow
+  WT3 Check a paragraph Check whether one paragraph gets its main idea across. Best with a selected passage
+  Style
+  WT6 Check my tone Consider how your words might sound to a colleague or client. Best with a selected passage
+  Structure
+  ST1 Check paragraph structure Spot paragraphs that split an idea or try to do too much. Best with the whole piece
+  ST2 Check document structure Examine the order and balance of sections across a whole report.
+  ST4 Map my document | ← Back | WT6 Check my tone | Next → | [Title of this draft] Client update
+
+## All drafts
+
+Screen: writing-doctor-desktop-drafts
+App: Writing Doctor Desktop (desktop app)
+Pictures: laptop-writing-doctor-desktop-drafts.png (laptop, 1280x720), desktop-writing-doctor-desktop-drafts.png (desktop, 1440x900), ipad-writing-doctor-desktop-drafts.png (ipad, 1024x768), dark-writing-doctor-desktop-drafts.png (dark, 1440x900)
+Question for a reviewer: Does the draft list identify the app correctly?
+Words on the screen:
+  Writing Doctor Desktop | Saved on this computer | Help ▾ | Settings | Your drafts | New draft | Open a file | Back up all drafts
+  Restore a backup | Sort by | Tiles | List
+  Client update 13 words · v0 · 0 feedback items Changed 12 Dec 2026, 14:00 The revised dates is in the calendar. Please confirm your availability by Friday.
+  Back up your drafts
+  Everything is saved in the Writing Doctor app on this computer only. Back up regularly with Back up all drafts at the top of this page, or set up Automatic backup to a folder in Settings: uninstalling or resetting the app can delete your drafts.
+  [Sort by] Last changed
+
+## Choose a tool — Check my tone
+
+Screen: writing-doctor-desktop-choose
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-writing-doctor-desktop-choose.png (laptop, 1280x720), desktop-writing-doctor-desktop-choose.png (desktop, 1440x900), ipad-writing-doctor-desktop-choose.png (ipad, 1024x768), dark-writing-doctor-desktop-choose.png (dark, 1440x900)
+Question for a reviewer: Can the writer recognise the selected check?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Best with a selected passage | Flow
+  WT3 Check a paragraph Check whether one paragraph gets its main idea across. Best with a selected passage
+  Style
+  WT6 Check my tone Consider how your words might sound to a colleague or client. Best with a selected passage
+  Structure
+  ST1 Check paragraph structure Spot paragraphs that split an idea or try to do too much. Best with the whole piece
+  ST2 Check document structure Examine the order and balance of sections across a whole report.
+  ST4 Map my document | ← Back | WT6 Check my tone | Next → | [Title of this draft] Client update
+
+## Choose a tool — Find my mistakes
+
+Screen: choose-mistakes
+App: Writing Doctor Desktop (desktop app)
+Tool: WT4-S
+Pictures: laptop-choose-mistakes.png (laptop, 1280x720), desktop-choose-mistakes.png (desktop, 1440x900), ipad-choose-mistakes.png (ipad, 1024x768), dark-choose-mistakes.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Choose a writing check | Proofreading
+  WT4-S Find my mistakes Spot spelling, grammar and punctuation issues, sentence by sentence. Best with a selected passage
+  Flow
+  WT9 Check sentence flow Follow the subject of each sentence to see where readers might lose the thread. Best with a selected passage
+  Clarity
+  WT2 Check sentence clarity Explore what makes a sentence difficult to understand, step by step. Best with a selected passage
+  Style | ← Back | WT4-S Find my mistakes | Next → | [Title of this draft] Client update
+
+## Choose a tool — Check sentence flow
+
+Screen: choose-flow
+App: Writing Doctor Desktop (desktop app)
+Tool: WT9
+Pictures: laptop-choose-flow.png (laptop, 1280x720), desktop-choose-flow.png (desktop, 1440x900), ipad-choose-flow.png (ipad, 1024x768), dark-choose-flow.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Choose a writing check | Proofreading
+  WT4-S Find my mistakes Spot spelling, grammar and punctuation issues, sentence by sentence. Best with a selected passage
+  Flow
+  WT9 Check sentence flow Follow the subject of each sentence to see where readers might lose the thread. Best with a selected passage
+  Clarity
+  WT2 Check sentence clarity Explore what makes a sentence difficult to understand, step by step. Best with a selected passage
+  Style | ← Back | WT9 Check sentence flow | Next → | [Title of this draft] Client update
+
+## Choose a tool — Check sentence clarity
+
+Screen: choose-clarity
+App: Writing Doctor Desktop (desktop app)
+Tool: WT2
+Pictures: laptop-choose-clarity.png (laptop, 1280x720), desktop-choose-clarity.png (desktop, 1440x900), ipad-choose-clarity.png (ipad, 1024x768), dark-choose-clarity.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Choose a writing check | Proofreading
+  WT4-S Find my mistakes Spot spelling, grammar and punctuation issues, sentence by sentence. Best with a selected passage
+  Flow
+  WT9 Check sentence flow Follow the subject of each sentence to see where readers might lose the thread. Best with a selected passage
+  Clarity
+  WT2 Check sentence clarity Explore what makes a sentence difficult to understand, step by step. Best with a selected passage
+  Style | ← Back | WT2 Check sentence clarity | Next → | [Title of this draft] Client update
+
+## Choose a tool — Identify unnecessary words
+
+Screen: choose-wordiness
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-choose-wordiness.png (laptop, 1280x720), desktop-choose-wordiness.png (desktop, 1440x900), ipad-choose-wordiness.png (ipad, 1024x768), dark-choose-wordiness.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send
+  WT4-S Find my mistakes Spot spelling, grammar and punctuation issues, sentence by sentence. Best with a selected passage
+  Flow
+  WT9 Check sentence flow Follow the subject of each sentence to see where readers might lose the thread. Best with a selected passage
+  Clarity
+  WT2 Check sentence clarity Explore what makes a sentence difficult to understand, step by step. Best with a selected passage
+  Style
+  WT6 Identify unnecessary words Find places to save words while protecting essential detail. Best with a selected passage
+  ← Back | WT6 Identify unnecessary words | Next → | [Title of this draft] Client update
+
+## Choose a tool — Check a paragraph
+
+Screen: choose-paragraph
+App: Writing Doctor Desktop (desktop app)
+Tool: WT3
+Pictures: laptop-choose-paragraph.png (laptop, 1280x720), desktop-choose-paragraph.png (desktop, 1440x900), ipad-choose-paragraph.png (ipad, 1024x768), dark-choose-paragraph.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Best with a selected passage | Style
+  WT6 Identify unnecessary words Find places to save words while protecting essential detail. Best with a selected passage
+  Flow
+  WT3 Check a paragraph Check whether one paragraph gets its main idea across. Best with a selected passage
+  Style
+  WT6 Check my tone Consider how your words might sound to a colleague or client. Best with a selected passage
+  Structure | ST1 Check paragraph structure | ← Back | WT3 Check a paragraph | Next → | [Title of this draft] Client update
+
+## Choose a tool — Check my tone
+
+Screen: choose-tone
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-choose-tone.png (laptop, 1280x720), desktop-choose-tone.png (desktop, 1440x900), ipad-choose-tone.png (ipad, 1024x768), dark-choose-tone.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Best with a selected passage | Flow
+  WT3 Check a paragraph Check whether one paragraph gets its main idea across. Best with a selected passage
+  Style
+  WT6 Check my tone Consider how your words might sound to a colleague or client. Best with a selected passage
+  Structure
+  ST1 Check paragraph structure Spot paragraphs that split an idea or try to do too much. Best with the whole piece
+  ST2 Check document structure Examine the order and balance of sections across a whole report.
+  ST4 Map my document | ← Back | WT6 Check my tone | Next → | [Title of this draft] Client update
+
+## Mistake follow-up — Learn from a mistake
+
+Screen: finding
+App: Writing Doctor Desktop (desktop app)
+Tool: WT5-E
+Pictures: laptop-finding.png (laptop, 1280x720), desktop-finding.png (desktop, 1440x900), ipad-finding.png (ipad, 1024x768), dark-finding.png (dark, 1440x900)
+Question for a reviewer: Does a specific finding lead to the lesson?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback 1 | Versions | Options | Hide | Back to feedback | Corrections
+  WT4-S sentence review of v0, 12 Dec 2026, 14:00
+  Hide list | 0 of 1 complete · 0 changes made
+  S1 The revised dates is in the calendar.
+  Previous | Correction 1 of 1 | Next | Sentence 1 To do | Sentence only | Sentence in context
+  Original, as you sent it: the numbers match the mistakes on the right
+  The revised dates is 1 in the calendar. | Your sentence: edit it here | Update draft | Mark as complete | What is wrong, and why (1 mistake)
+  1 | grammar | Mistake | “is” | Correction | are | Why | Check the subject of the verb. | Grammar note | The verb agrees with its subject.
+  Learn from a mistake
+  Make the changes yourself, in your own typing. To ask the coach about this sentence in the same chat, start your message with S1.
+  [Title of this draft] Client update
+  [Your sentence: edit it here] The revised dates is in the calendar.
+
+## Choose a tool — Check paragraph structure
+
+Screen: choose-paragraphs
+App: Writing Doctor Desktop (desktop app)
+Tool: ST1
+Pictures: laptop-choose-paragraphs.png (laptop, 1280x720), desktop-choose-paragraphs.png (desktop, 1440x900), ipad-choose-paragraphs.png (ipad, 1024x768), dark-choose-paragraphs.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Best with a selected passage | Style
+  WT6 Check my tone Consider how your words might sound to a colleague or client. Best with a selected passage
+  Structure
+  ST1 Check paragraph structure Spot paragraphs that split an idea or try to do too much. Best with the whole piece
+  ST2 Check document structure Examine the order and balance of sections across a whole report. Best with the whole piece
+  ST4 Map my document Build a reverse outline to see what each part actually does. Best with the whole piece
+  WT10 Identify sentence subjects | ← Back | ST1 Check paragraph structure | Next → | [Title of this draft] Client update
+
+## Choose a tool — Check document structure
+
+Screen: choose-structure
+App: Writing Doctor Desktop (desktop app)
+Tool: ST2
+Pictures: laptop-choose-structure.png (laptop, 1280x720), desktop-choose-structure.png (desktop, 1440x900), ipad-choose-structure.png (ipad, 1024x768), dark-choose-structure.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send
+  WT6 Check my tone Consider how your words might sound to a colleague or client. Best with a selected passage
+  Structure
+  ST1 Check paragraph structure Spot paragraphs that split an idea or try to do too much. Best with the whole piece
+  ST2 Check document structure Examine the order and balance of sections across a whole report. Best with the whole piece
+  ST4 Map my document Build a reverse outline to see what each part actually does. Best with the whole piece
+  Flow
+  WT10 Identify sentence subjects Practise finding the subject of each sentence in your own writing.
+  Follow your organisation’s rules on AI use. Leave out names and confidential details.
+  ← Back | ST2 Check document structure | Next → | [Title of this draft] Client update
+
+## Choose a tool — Map my document
+
+Screen: choose-outline
+App: Writing Doctor Desktop (desktop app)
+Tool: ST4
+Pictures: laptop-choose-outline.png (laptop, 1280x720), desktop-choose-outline.png (desktop, 1440x900), ipad-choose-outline.png (ipad, 1024x768), dark-choose-outline.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Best with a selected passage | Structure
+  ST1 Check paragraph structure Spot paragraphs that split an idea or try to do too much. Best with the whole piece
+  ST2 Check document structure Examine the order and balance of sections across a whole report. Best with the whole piece
+  ST4 Map my document Build a reverse outline to see what each part actually does. Best with the whole piece
+  Flow
+  WT10 Identify sentence subjects Practise finding the subject of each sentence in your own writing. Best with a selected passage
+  Follow your organisation’s rules on AI use. Leave out names and confidential details.
+  ← Back | ST4 Map my document | Next → | [Title of this draft] Client update
+
+## Choose a tool — Identify sentence subjects
+
+Screen: choose-subjects
+App: Writing Doctor Desktop (desktop app)
+Tool: WT10
+Pictures: laptop-choose-subjects.png (laptop, 1280x720), desktop-choose-subjects.png (desktop, 1440x900), ipad-choose-subjects.png (ipad, 1024x768), dark-choose-subjects.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Structure
+  Spot paragraphs that split an idea or try to do too much. Best with the whole piece
+  ST2 Check document structure Examine the order and balance of sections across a whole report. Best with the whole piece
+  ST4 Map my document Build a reverse outline to see what each part actually does. Best with the whole piece
+  Flow
+  WT10 Identify sentence subjects Practise finding the subject of each sentence in your own writing. Best with a selected passage
+  Follow your organisation’s rules on AI use. Leave out names and confidential details.
+  Writing checks v4.5.0, released 2026-12-15. 10 tools.
+  ← Back | WT10 Identify sentence subjects | Next → | [Title of this draft] Client update
+
+## Send or copy — Check my tone
+
+Screen: send-tone
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-send-tone.png (laptop, 1280x720), desktop-send-tone.png (desktop, 1440x900), ipad-send-tone.png (ipad, 1024x768), dark-send-tone.png (dark, 1440x900)
+Question for a reviewer: Is it clear who sends what to the provider?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Copy the prompt into your AI chat | Copy and open ChatGPT
+  Copy prompt | Save prompt as a file
+  Paste it into your own AI chat (or attach the file if the message is too long). Use Paste reply to save one reply, a summary or the full conversation. Writing Doctor saves a version of your draft each time you copy a prompt.
+  How you use AI: copy and paste, ChatGPT | Change
+  Follow your organisation’s rules on AI use. Leave out names and confidential details.
+  Writing checks v4.5.0, released 2026-12-15. 10 tools.
+  ← Back | WT6 Check my tone | [Title of this draft] Client update
+
+## Feedback — Check my tone
+
+Screen: feedback-tone
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-feedback-tone.png (laptop, 1280x720), desktop-feedback-tone.png (desktop, 1440x900), ipad-feedback-tone.png (ipad, 1024x768), dark-feedback-tone.png (dark, 1440x900)
+Question for a reviewer: Is the check recognisable in the response?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback 1 | Versions | Options | Hide | Your draft | Edit in focus
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Feedback only | Default | Like draft | Customise…
+  Check my tone Collapse WT6 about v0 12 Dec 2026, 14:00
+  Conversation
+  What might a reader understand by Friday? Decide whether you need a more precise deadline.
+  More | Show text I sent | Compare versions | Remove feedback | [Title of this draft] Client update
+
+## History — Check my tone
+
+Screen: history-tone
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-history-tone.png (laptop, 1280x720), desktop-history-tone.png (desktop, 1440x900), ipad-history-tone.png (ipad, 1024x768), dark-history-tone.png (dark, 1440x900)
+Question for a reviewer: Can the writer trace which check they used?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback 1 | Versions | Options | Collapse ▴ | Hide | Save version | Compare last | Compare two | Go back | Versions
+  Show history | View record | Download record | Analysis report | History
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Go back to v0
+  Your draft now is saved as a version first, so nothing is lost.
+  Earlier copies | History
+  Every step is kept: each version of your draft, what you sent, the tool and settings, and the feedback.
+  View the AI-use record
+  to read it all in one place, then print it or save it.
+  Pasted the writing coach’s feedback 12 Dec 2026, 14:00. From WT6.
+  Show feedback
+  Sent the whole piece to WT6 Check my tone 12 Dec 2026, 14:00. Draft v0. 13 words. English: UK English; EAL mode: off; bring back: feedback. Prompt v4.5.0. Copied into the writer's own AI chat.
+  Show text
+  v0 saved First draft 12 Dec 2026, 14:00. 13 words.
+  Compare with your draft now | Show text | [Title of this draft] Client update
+
+## Send or copy — Identify unnecessary words
+
+Screen: send-wordiness
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-send-wordiness.png (laptop, 1280x720), desktop-send-wordiness.png (desktop, 1440x900), ipad-send-wordiness.png (ipad, 1024x768), dark-send-wordiness.png (dark, 1440x900)
+Question for a reviewer: Is it clear who sends what to the provider?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Writing checks
+  Choose one check. You make every revision.
+  1 Tool | 2 What to send | 3 Check options | 4 Send | Copy the prompt into your AI chat | Copy and open ChatGPT
+  Copy prompt | Save prompt as a file
+  Paste it into your own AI chat (or attach the file if the message is too long). Use Paste reply to save one reply, a summary or the full conversation. Writing Doctor saves a version of your draft each time you copy a prompt.
+  How you use AI: copy and paste, ChatGPT | Change
+  Follow your organisation’s rules on AI use. Leave out names and confidential details.
+  Writing checks v4.5.0, released 2026-12-15. 10 tools.
+  ← Back | WT6 Identify unnecessary words | [Title of this draft] Client update
+
+## Feedback — Identify unnecessary words
+
+Screen: feedback-wordiness
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-feedback-wordiness.png (laptop, 1280x720), desktop-feedback-wordiness.png (desktop, 1440x900), ipad-feedback-wordiness.png (ipad, 1024x768), dark-feedback-wordiness.png (dark, 1440x900)
+Question for a reviewer: Is the check recognisable in the response?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback 1 | Versions | Options | Hide | Your draft | Edit in focus
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Feedback only | Default | Like draft | Customise…
+  Identify unnecessary words Collapse WT6 about v0 12 Dec 2026, 14:00
+  Conversation
+  What might a reader understand by Friday? Decide whether you need a more precise deadline.
+  More | Show text I sent | Compare versions | Remove feedback | [Title of this draft] Client update
+
+## History — Identify unnecessary words
+
+Screen: history-wordiness
+App: Writing Doctor Desktop (desktop app)
+Tool: WT6
+Pictures: laptop-history-wordiness.png (laptop, 1280x720), desktop-history-wordiness.png (desktop, 1440x900), ipad-history-wordiness.png (ipad, 1024x768), dark-history-wordiness.png (dark, 1440x900)
+Question for a reviewer: Can the writer trace which check they used?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback 1 | Versions | Options | Collapse ▴ | Hide | Save version | Compare last | Compare two | Go back | Versions
+  Show history | View record | Download record | Analysis report | History
+  The revised dates is in the calendar. Please confirm your availability by Friday.
+  Go back to v0
+  Your draft now is saved as a version first, so nothing is lost.
+  Earlier copies | History
+  Every step is kept: each version of your draft, what you sent, the tool and settings, and the feedback.
+  View the AI-use record
+  to read it all in one place, then print it or save it.
+  Pasted the writing coach’s feedback 12 Dec 2026, 14:00. From WT6.
+  Show feedback
+  Sent the whole piece to WT6 Identify unnecessary words 12 Dec 2026, 14:00. Draft v0. 13 words. English: UK English; EAL mode: off; bring back: feedback. Prompt v4.5.0. Copied into the writer's own AI chat.
+  Show text
+  v0 saved First draft 12 Dec 2026, 14:00. 13 words.
+  Compare with your draft now | Show text | [Title of this draft] Client update
+
+## Document settings
+
+Screen: settings
+App: Writing Doctor Desktop (desktop app)
+Pictures: laptop-settings.png (laptop, 1280x720), desktop-settings.png (desktop, 1440x900), ipad-settings.png (ipad, 1024x768), dark-settings.png (dark, 1440x900)
+Question for a reviewer: Do the document options suit this audience?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Writing checks | Paste reply
+  Feedback | Versions | Options | Hide | Options for this draft
+  These apply to Client update only. Settings (top right) hold what applies to all your drafts.
+  Project
+  The project or client this draft belongs to. The Drafts page can sort and show your drafts by project. It is not sent to the coach.
+  Project | Professional context
+  These go into every prompt you send from this draft.
+  Level Clear for the reader, not academic.
+  Subject | Task type | English for this draft | EAL mode for this draft | What are you worried about? (optional)
+  [Title of this draft] Client update | [Project] For example, Board papers
+  [Level Clear for the reader, not academic.] My default (Work)
+  [Subject] For example, a client briefing
+  [Task type] Not given
+  [English for this draft] My default (UK English)
+  [EAL mode for this draft] My default (off)
