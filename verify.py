@@ -3,7 +3,7 @@ from pathlib import Path
 from hashlib import sha256
 import json
 
-for name in ('writing-doctor', 'tutor', 'reflective'):
+for name in ('writing-doctor', 'tutor', 'reflective', 'sports-reporter'):
     folder = Path('ui-review') / name
     manifest = json.loads((folder/'gallery-files.json').read_bytes())
     files = manifest['files']

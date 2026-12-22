@@ -4,6 +4,7 @@
 
 - [Writing Doctor](ui-review/writing-doctor/index.html)
 - [TutorPrompts and Draft Desk](ui-review/tutor/index.html)
+- [Sports Reporter](ui-review/sports-reporter/index.html)
 - [Reflective Writer](ui-review/reflective/index.html)
 
 All captures use fictional examples. Desktop views use simulated local storage. Select a screenshot to see it at full size. The HTML indexes and image manifests are generated from the products' shared review tooling.
