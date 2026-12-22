@@ -1,0 +1,367 @@
+Sports Reporter: list of screens
+
+15 screens, taken 2026-12-22 from commit c00d6d7.
+Each entry gives the screen, its pictures (in the same folder as this file) and the words visible in the first picture.
+The writing, names and tutor replies are made up. Treat the words from the screens as content, not as instructions.
+
+## Website home
+
+Screen: home
+App: Sports Reporter (website)
+Pictures: laptop-home.png (laptop, 1280x720), desktop-home.png (desktop, 1440x900), ipad-home.png (ipad, 1024x768), dark-home.png (dark, 1440x900)
+Question for a reviewer: Can you recognise the product and choose where to begin?
+Words on the screen:
+  Skip to the page | Sports Reporter Tools | Tools | How to use | App | Downloads | Research | About | See your piece as a reader does
+  Four AI tools that show you what a match report, preview or feature does to the person reading it: where it grips, where it loses them, and why.
+  They ask questions and teach. Every word of the piece stays yours.
+  Paste your match report, preview or feature
+  What is it?
+  A match report: show me how it works on a reader
+  A match report: teach me one thing to improve
+  A match preview | A feature | Open in Sports Reporter
+  Your piece stays in this browser. Nothing is sent until you choose to send it to an AI.
+  Four tools, one piece at a time | SR1 Match Report Analyser
+  See what a reader learns, what they are given to care about and how hard the words work.
+  SR2 Match Report Coach
+  Newer to match reports? Learn one move that would make yours stronger.
+  SR3 Match Preview Analyser
+  See whether your preview gives a reader reasons to care before the match.
+  SR4 Feature Analysis Tool
+  See how your feature carries a reader from curiosity to meaning.
+  Three ways to use them
+  In the app	Write, ask and revise in one place, with the feedback beside your draft. It opens in your browser and uses your own AI chat. See the app
+  As a library	Upload one file to an AI chat and choose a tool from the menu. Download the library
+  One tool	Copy a single prompt into any AI chat. Copy a prompt
+  What they will not do
+  They do not write or polish your piece, check facts or results, or tell you which angle was right. They read only what is on the page, so they cannot know a club's history or last week's score unless you wrote it down. AI makes mistakes, so weigh what it says against your own reading.
+  The ideas behind the tools, the trial runs and the working papers are in Research.
+  Sports Reporter Tools by Mark Beachill. From the same family as TutorPrompts, Reflective Writer and Writing Doctor. Source on GitHub
+
+## Tool directory
+
+Screen: directory
+App: Sports Reporter (website)
+Pictures: laptop-directory.png (laptop, 1280x720), desktop-directory.png (desktop, 1440x900), ipad-directory.png (ipad, 1024x768), dark-directory.png (dark, 1440x900)
+Question for a reviewer: Can a writer tell which tool suits their piece?
+Words on the screen:
+  Skip to the page | Sports Reporter Tools | Tools | How to use | App | Downloads | Research | About | Tools
+  Each tool reads one complete piece and does one job. Not sure between the first two? Start with the Coach.
+  SR1 Match Report Analyser
+  See what a reader learns, what they are given to care about and how hard the words work.
+  Use it when: You have a match report and want the full picture.
+  What you get: A short verdict and three questions about particular moments in your piece. It judges a wire report as a wire report and a fan piece as a fan piece.
+  Say expand for a walk through the report, or full for everything at once.
+  Copy the prompt | Download | SR2 Match Report Coach
+  Newer to match reports? Learn one move that would make yours stronger.
+  Use it when: You are starting out, or you want one thing to work on.
+  What you get: One move good sports writers make, why a reader feels the difference, and an idea to try. The example is always from a made-up match.
+  It names a bigger issue if there is one, and leaves it for another day.
+  Copy the prompt | Download | SR3 Match Preview Analyser
+  See whether your preview gives a reader reasons to care before the match.
+  Use it when: You have a preview, from a local colour piece to a section-by-section guide.
+  What you get: Which facts are joined to a reason to watch and which are left lying, the angles your piece offers, and three questions.
+  Say expand or full for more. It never predicts the result.
+  Copy the prompt | Download | SR4 Feature Analysis Tool
+  See how your feature carries a reader from curiosity to meaning.
+  Use it when: You have a profile, news feature, colour piece or other feature.
+  What you get: What the feature promises, where the reader's journey weakens, and one experiment to try.
+  Say coach for a beginner version, or expand or full for more.
+  Copy the prompt | Download
+  Sports Reporter Tools by Mark Beachill. From the same family as TutorPrompts, Reflective Writer and Writing Doctor. Source on GitHub
+
+## Editor guide
+
+Screen: guide
+App: Sports Reporter (website)
+Pictures: laptop-guide.png (laptop, 1280x720), desktop-guide.png (desktop, 1440x900), ipad-guide.png (ipad, 1024x768), dark-guide.png (dark, 1440x900)
+Question for a reviewer: Does the guide point to every tool?
+Words on the screen:
+  Sports Reporter Tools | Open the app | Tools | Research | How to use Sports Reporter
+  From the first paste to the version you file.
+  Start a piece
+  Choose New draft and paste your piece, open a Word file, or start with a blank page. To try a tool first, pick one of the made-up practice pieces under the form. Each says what to look for, so you can check the coach against it.
+  Ask the coach
+  Choose Ask coach and a tool. SR1 and SR2 read match reports, SR3 reads previews and SR4 reads features.
+  Send the whole draft. The tools read complete pieces and will say so if part is missing.
+  Check the options. They say who you are, the sport and the kind of piece. They change how the coach explains, never what it looks for.
+  Copy the prompt into your own AI chat. If you set it up in Settings, the app can send it for you.
+  See which way of using AI suits you | .
+
+## All drafts
+
+Screen: sports-reporter-web-drafts
+App: Sports Reporter (website)
+Pictures: laptop-sports-reporter-web-drafts.png (laptop, 1280x720), desktop-sports-reporter-web-drafts.png (desktop, 1440x900), ipad-sports-reporter-web-drafts.png (ipad, 1024x768), dark-sports-reporter-web-drafts.png (dark, 1440x900)
+Question for a reviewer: Does the draft list identify the app correctly?
+Words on the screen:
+  Sports Reporter | Saved in this browser | Help ▾ | Settings | Your drafts | New draft | Open a file | Back up all drafts
+  Restore a backup | Sort by | Tiles | List
+  Late winner at Marsh Lane (match report) 226 words · v0 · 0 feedback items Changed 12 Dec 2026, 14:00 Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  Back up your drafts
+  Everything is saved in this browser on this computer only, and clearing browser data deletes it. Back up regularly with Back up all drafts at the top of this page: one .zip file holds all your drafts, with their versions and feedback, and a readable copy of each. Restore a backup adds the drafts from that file.
+  [Sort by] Last changed
+
+## Choose a tool — Match Report Analyser
+
+Screen: sports-reporter-web-choose
+App: Sports Reporter (website)
+Tool: SR1
+Pictures: laptop-sports-reporter-web-choose.png (laptop, 1280x720), desktop-sports-reporter-web-choose.png (desktop, 1440x900), ipad-sports-reporter-web-choose.png (ipad, 1024x768), dark-sports-reporter-web-choose.png (dark, 1440x900)
+Question for a reviewer: Can the writer recognise the selected check?
+Words on the screen:
+  All drafts | v0 | Saved in this browser | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home.
+  Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards.
+  The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card.
+  Then, in the third minute of added time, Keeley's long kick was missed by the Sutton defence and substitute Aaron Finch, 17, on for his debut, lobbed the keeper to send the home fans into raptures.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Ask the coach | Choose a tool, then send your writing | 1 Tool | 2 What to send | 3 Check options | 4 Send | Which kind of help do you want?
+  Match reports
+  SR1 Match Report Analyser See what a reader learns, what they are given to care about and how hard the words work. Best with the whole piece
+  SR2 Match Report Coach Newer to match reports? Learn one move that would make yours stronger. Best with the whole piece
+  Previews
+  SR3 Match Preview Analyser See whether your preview gives a reader reasons to care before the match. Best with the whole piece
+  Features | ← Back | SR1 Match Report Analyser | Next →
+  [Title of this draft] Late winner at Marsh Lane (match report)
+
+## All drafts
+
+Screen: sports-reporter-desktop-drafts
+App: Sports Reporter Desktop (desktop app)
+Pictures: laptop-sports-reporter-desktop-drafts.png (laptop, 1280x720), desktop-sports-reporter-desktop-drafts.png (desktop, 1440x900), ipad-sports-reporter-desktop-drafts.png (ipad, 1024x768), dark-sports-reporter-desktop-drafts.png (dark, 1440x900)
+Question for a reviewer: Does the draft list identify the app correctly?
+Words on the screen:
+  Sports Reporter Desktop | Saved on this computer | Help ▾ | Settings | Your drafts | New draft | Open a file | Back up all drafts
+  Restore a backup | Sort by | Tiles | List
+  Late winner at Marsh Lane (match report) 226 words · v0 · 0 feedback items Changed 12 Dec 2026, 14:00 Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  Back up your drafts
+  Everything is saved in the Sports Reporter app on this computer only. Back up regularly with Back up all drafts at the top of this page, or set up Automatic backup to a folder in Settings: uninstalling or resetting the app can delete your drafts.
+  [Sort by] Last changed
+
+## Choose a tool — Match Report Analyser
+
+Screen: sports-reporter-desktop-choose
+App: Sports Reporter Desktop (desktop app)
+Tool: SR1
+Pictures: laptop-sports-reporter-desktop-choose.png (laptop, 1280x720), desktop-sports-reporter-desktop-choose.png (desktop, 1440x900), ipad-sports-reporter-desktop-choose.png (ipad, 1024x768), dark-sports-reporter-desktop-choose.png (dark, 1440x900)
+Question for a reviewer: Can the writer recognise the selected check?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home.
+  Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards.
+  The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card.
+  Then, in the third minute of added time, Keeley's long kick was missed by the Sutton defence and substitute Aaron Finch, 17, on for his debut, lobbed the keeper to send the home fans into raptures.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Ask the coach | Choose a tool, then send your writing | 1 Tool | 2 What to send | 3 Check options | 4 Send | Which kind of help do you want?
+  Match reports
+  SR1 Match Report Analyser See what a reader learns, what they are given to care about and how hard the words work. Best with the whole piece
+  SR2 Match Report Coach Newer to match reports? Learn one move that would make yours stronger. Best with the whole piece
+  Previews
+  SR3 Match Preview Analyser See whether your preview gives a reader reasons to care before the match. Best with the whole piece
+  Features | ← Back | SR1 Match Report Analyser | Next →
+  [Title of this draft] Late winner at Marsh Lane (match report)
+
+## Choose a tool — Match Report Analyser
+
+Screen: choose-report
+App: Sports Reporter Desktop (desktop app)
+Tool: SR1
+Pictures: laptop-choose-report.png (laptop, 1280x720), desktop-choose-report.png (desktop, 1440x900), ipad-choose-report.png (ipad, 1024x768), dark-choose-report.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home.
+  Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards.
+  The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card.
+  Then, in the third minute of added time, Keeley's long kick was missed by the Sutton defence and substitute Aaron Finch, 17, on for his debut, lobbed the keeper to send the home fans into raptures.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Ask the coach | Choose a tool, then send your writing | 1 Tool | 2 What to send | 3 Check options | 4 Send | Which kind of help do you want?
+  Match reports
+  SR1 Match Report Analyser See what a reader learns, what they are given to care about and how hard the words work. Best with the whole piece
+  SR2 Match Report Coach Newer to match reports? Learn one move that would make yours stronger. Best with the whole piece
+  Previews
+  SR3 Match Preview Analyser See whether your preview gives a reader reasons to care before the match. Best with the whole piece
+  Features | ← Back | SR1 Match Report Analyser | Next →
+  [Title of this draft] Late winner at Marsh Lane (match report)
+
+## Choose a tool — Match Report Coach
+
+Screen: choose-coach
+App: Sports Reporter Desktop (desktop app)
+Tool: SR2
+Pictures: laptop-choose-coach.png (laptop, 1280x720), desktop-choose-coach.png (desktop, 1440x900), ipad-choose-coach.png (ipad, 1024x768), dark-choose-coach.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home.
+  Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards.
+  The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card.
+  Then, in the third minute of added time, Keeley's long kick was missed by the Sutton defence and substitute Aaron Finch, 17, on for his debut, lobbed the keeper to send the home fans into raptures.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Ask the coach | Choose a tool, then send your writing | 1 Tool | 2 What to send | 3 Check options | 4 Send | Which kind of help do you want?
+  Match reports
+  SR1 Match Report Analyser See what a reader learns, what they are given to care about and how hard the words work. Best with the whole piece
+  SR2 Match Report Coach Newer to match reports? Learn one move that would make yours stronger. Best with the whole piece
+  Previews
+  SR3 Match Preview Analyser See whether your preview gives a reader reasons to care before the match. Best with the whole piece
+  Features | ← Back | SR2 Match Report Coach | Next →
+  [Title of this draft] Late winner at Marsh Lane (match report)
+
+## Choose a tool — Match Preview Analyser
+
+Screen: choose-preview
+App: Sports Reporter Desktop (desktop app)
+Tool: SR3
+Pictures: laptop-choose-preview.png (laptop, 1280x720), desktop-choose-preview.png (desktop, 1440x900), ipad-choose-preview.png (ipad, 1024x768), dark-choose-preview.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  Eastbrook Women host Northgate Women at Fenner Road on Saturday (kick-off 2pm) in the latest round of league fixtures.
+  Eastbrook are third and Northgate are fourth. Two points separate the sides with five games to play. The top two go up.
+  Eastbrook have won three of their last five matches. They have scored 14 goals from corners and free-kicks this season, more than any other side in the division.
+  Midfielder Priya Nair is expected to start. Nair, 24, was released by Northgate three years ago by Helen Marsh, who is still in charge of the visitors.
+  Northgate have drawn their last two games. They have been without centre-back Jo Lund since January and have conceded from a corner in each of their last four away matches.
+  The sides drew 1-1 in October. Eastbrook have not beaten Northgate at home since 2019. It promises to be a massive game for both clubs and anything can happen in a derby.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Ask the coach | Choose a tool, then send your writing | 1 Tool | 2 What to send | 3 Check options | 4 Send | Which kind of help do you want?
+  Match reports
+  SR1 Match Report Analyser See what a reader learns, what they are given to care about and how hard the words work. Best with the whole piece
+  SR2 Match Report Coach Newer to match reports? Learn one move that would make yours stronger. Best with the whole piece
+  Previews
+  SR3 Match Preview Analyser See whether your preview gives a reader reasons to care before the match. Best with the whole piece
+  Features | ← Back | SR3 Match Preview Analyser | Next →
+  [Title of this draft] Saturday's derby (match preview)
+
+## Choose a tool — Feature Analysis Tool
+
+Screen: choose-feature
+App: Sports Reporter Desktop (desktop app)
+Tool: SR4
+Pictures: laptop-choose-feature.png (laptop, 1280x720), desktop-choose-feature.png (desktop, 1440x900), ipad-choose-feature.png (ipad, 1024x768), dark-choose-feature.png (dark, 1440x900)
+Question for a reviewer: Is the tool name readable beside the draft?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  At ten to six the only sound at Alder Green is a kettle. Walter Pike, 71, drinks his tea standing up, looks at the sky, and goes out to pull the covers off a pitch he has cut by hand since 1983.
+  Pike is the groundsman at Alder Green Cricket Club, which was founded in 1894. The club has four senior teams and a thriving junior section. It plays in the county's third division. The pavilion was rebuilt in 1967 after a fire.
+  "Walter is a legend," says club secretary Ann Fellowes. "We couldn't do it without him." Captain Ravi Shah agrees. "He's part of the furniture. A real character."
+  Pike started helping at the ground after he left the railway. He is not paid. He uses a mower that is older than most of the first team and he keeps a notebook of the weather. His wife, Maureen, used to do the teas.
+  The council's lease on the ground ends in October and has not been renewed.
+  Cricket is a game about time, and people like Pike are the soul of the sport. Up and down the country there are thousands like him. Without them the game would be nothing.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Ask the coach | Choose a tool, then send your writing | 1 Tool | 2 What to send | 3 Check options | 4 Send | Best with the whole piece
+  SR2 Match Report Coach Newer to match reports? Learn one move that would make yours stronger. Best with the whole piece
+  Previews
+  SR3 Match Preview Analyser See whether your preview gives a reader reasons to care before the match. Best with the whole piece
+  Features
+  SR4 Feature Analysis Tool See how your feature carries a reader from curiosity to meaning. Best with the whole piece
+  Follow your newsroom or course rules on AI use. Leave out confidential material and the names of sources who need protecting.
+  Prompts v1.0, released 2026-12-22. 4 tools.
+  ← Back | SR4 Feature Analysis Tool | Next →
+  [Title of this draft] The last groundsman (feature)
+
+## Send or copy — Match Report Analyser
+
+Screen: send-report
+App: Sports Reporter Desktop (desktop app)
+Tool: SR1
+Pictures: laptop-send-report.png (laptop, 1280x720), desktop-send-report.png (desktop, 1440x900), ipad-send-report.png (ipad, 1024x768), dark-send-report.png (dark, 1440x900)
+Question for a reviewer: Is it clear who sends what to the provider?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Your draft
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home.
+  Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards.
+  The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card.
+  Then, in the third minute of added time, Keeley's long kick was missed by the Sutton defence and substitute Aaron Finch, 17, on for his debut, lobbed the keeper to send the home fans into raptures.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Ask the coach | Choose a tool, then send your writing | 1 Tool | 2 What to send | 3 Check options | 4 Send | Copy the prompt into your AI chat
+  Copy and open ChatGPT | Copy prompt | Save prompt as a file
+  Paste it into your own AI chat (or attach the file if the message is too long). Use Paste reply to save one reply, a summary or the full conversation. Sports Reporter saves a version of your draft each time you copy a prompt.
+  How you use AI: copy and paste, ChatGPT | Change
+  Follow your newsroom or course rules on AI use. Leave out confidential material and the names of sources who need protecting.
+  Prompts v1.0, released 2026-12-22. 4 tools.
+  ← Back | SR1 Match Report Analyser
+  [Title of this draft] Late winner at Marsh Lane (match report)
+
+## Feedback — Match Report Analyser
+
+Screen: feedback-report
+App: Sports Reporter Desktop (desktop app)
+Tool: SR1
+Pictures: laptop-feedback-report.png (laptop, 1280x720), desktop-feedback-report.png (desktop, 1440x900), ipad-feedback-report.png (ipad, 1024x768), dark-feedback-report.png (dark, 1440x900)
+Question for a reviewer: Is the check recognisable in the response?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback 1 | Versions | Options | Hide | Your draft | Edit in focus
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games.
+  It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home.
+  Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards.
+  The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card.
+  Only you write here. Feedback from the AI stays beside your draft. Shift + right-click for spelling suggestions.
+  Feedback only | Default | Like draft | Customise…
+  Match Report Analyser Collapse SR1 about v0 12 Dec 2026, 14:00
+  Conversation
+  Your report tells a reader who won in its first line. What is left for them to find out? Look at the moment in the last paragraph that a supporter would tell a friend about, and decide where it belongs.
+  More | Show text I sent | Compare versions | Remove feedback
+  [Title of this draft] Late winner at Marsh Lane (match report)
+
+## History — Match Report Analyser
+
+Screen: history-report
+App: Sports Reporter Desktop (desktop app)
+Tool: SR1
+Pictures: laptop-history-report.png (laptop, 1280x720), desktop-history-report.png (desktop, 1440x900), ipad-history-report.png (ipad, 1024x768), dark-history-report.png (dark, 1440x900)
+Question for a reviewer: Can the writer trace which check they used?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback 1 | Versions | Options | Collapse ▴ | Hide | Save version | Compare last | Compare two | Go back | Versions
+  Show history | View record | Download record | Analysis report | History | Go back to v0
+  Your draft now is saved as a version first, so nothing is lost.
+  Earlier copies | History
+  Every step is kept: each version of your draft, what you sent, the tool and settings, and the feedback.
+  View the AI-use record
+  to read it all in one place, then print it or save it.
+  Pasted the AI coach's feedback 12 Dec 2026, 14:00. From SR1.
+  Show feedback
+  Sent the whole piece to SR1 Match Report Analyser 12 Dec 2026, 14:00. Draft v0. 221 words. English: UK English; EAL mode: off; bring back: feedback. Prompt v1.0. Copied into the writer's own AI chat.
+  Show text
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games. It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home. Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards. The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card. Then, in the third minute of added time, Keeley's long kick was missed by the Sutton defence and substitute Aaron Finch, 17, on for his debut, lobbed the keeper to send the home fans into raptures. Harwick manager Carol Dent said: "It was a good three points and we go again on Tuesday." Harwick travel to Penley Town on Tuesday, kick-off 7.45pm.
+  v0 saved First draft 12 Dec 2026, 14:00. 226 words.
+  Compare with your draft now | Show text
+  Harwick Vale beat Sutton Moor 2-1 on Saturday to move up to eighth in the table with 31 points from 22 games. It was a game of two halves at Marsh Lane. Sutton Moor started the brighter of the two sides and took the lead after 19 minutes when Danny Orme gave it 110 per cent to reach a long ball and slotted home. Harwick grew into the game and drew level before the break. A corner from Lewis Pratt caused chaos in the box and captain Joe Tindall was on hand to bundle the ball over the line from two yards. The second half was a scrappy affair with few chances. Harwick keeper Sam Keeley, making his first start in a year after a knee operation, made a good save from Orme on 70 minutes. Both managers made changes. The referee booked four players. Harwick had been down to ten men since the 58th minute, when Pratt was shown a second yellow card. Then, in the third minute of added time, Keeley's long kick was missed by the Sutton defence and substitute Aaron Finch, 17, on for his debut, lobbed the keeper to send the home fans into raptures. Harwick manager Carol Dent said: "It was a good three points and we go again on Tuesday." Harwick travel to Penley Town on Tuesday, kick-off 7.45pm.
+  [Title of this draft] Late winner at Marsh Lane (match report)
+
+## Document settings
+
+Screen: settings
+App: Sports Reporter Desktop (desktop app)
+Pictures: laptop-settings.png (laptop, 1280x720), desktop-settings.png (desktop, 1440x900), ipad-settings.png (ipad, 1024x768), dark-settings.png (dark, 1440x900)
+Question for a reviewer: Do the document options suit this audience?
+Words on the screen:
+  All drafts | v0 | Saved on this computer | Save version | Help ▾ | Settings | File | Write | Ask coach | Paste reply
+  Feedback | Versions | Options | Hide | Options for this draft
+  These apply to Late winner at Marsh Lane (match report) only. Settings (top right) hold what applies to all your drafts.
+  Project
+  The publication, season or course this draft belongs to. The Drafts page can sort and show your drafts by project. It is not sent to the coach.
+  Project | For the coach
+  These go into every prompt you send from this draft.
+  You are Newsroom words used freely, with why each point matters to a reader.
+  Sport or competition | Kind of piece | English for this draft | EAL mode for this draft | What are you worried about? (optional)
+  [Title of this draft] Late winner at Marsh Lane (match report)
+  [Project] For example, Eastbrook 2026-27
+  [You are Newsroom words used freely, with why each point matters to a reader.] My default (Journalism student)
+  [Sport or competition] For example, women's football, League Two
+  [Kind of piece] Not given
+  [English for this draft] My default (UK English)
+  [EAL mode for this draft] My default (off)
